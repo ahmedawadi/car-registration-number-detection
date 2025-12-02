@@ -9,7 +9,7 @@ const nextConfig = {
   },
   env: {
     NEXT_PUBLIC_BACKEND_URL:
-      process.env.NEXT_PUBLIC_BACKEND_URL || "http://192.168.100.20:8001",
+      process.env.NEXT_PUBLIC_BACKEND_URL || "http://10.169.60.58:8001",
   },
 };
 
